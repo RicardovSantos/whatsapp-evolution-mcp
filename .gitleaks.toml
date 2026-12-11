@@ -1,0 +1,8 @@
+# Regras padrão do gitleaks, liberando só os testes: lá há valores fictícios
+# (ex.: "token": "abc123456789") que provam que o mascaramento funciona.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "valores fictícios nos testes"
+paths = ['''tests/''']

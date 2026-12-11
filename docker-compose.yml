@@ -1,0 +1,12 @@
+services:
+  whatsapp-evolution-mcp:
+    build: .
+    env_file: .env          # copie .env.example para .env e preencha
+    ports:
+      - "127.0.0.1:8080:8080"   # só local; para expor, use proxy reverso com HTTPS
+    volumes:
+      - dados:/data         # SQLite: envios pendentes, histórico e arquivadas
+    restart: unless-stopped
+    # Se a Evolution roda em outra rede Docker, conecte este serviço a ela (networks:).
+volumes:
+  dados:
