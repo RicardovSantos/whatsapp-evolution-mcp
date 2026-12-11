@@ -21,6 +21,12 @@ O MCP não usa webhook: lê as mensagens direto do banco da Evolution.
 
 > **Atenção:** este servidor lê conversas privadas e pode mandar mensagens em seu nome. Mensagens recebidas são conteúdo de terceiros e podem tentar enganar o agente. Leia o [SECURITY.md](SECURITY.md) antes de ligar.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Eu atendo e prospecto em três números de WhatsApp. Na primeira varredura eram mais de 270 conversas sem retorno, e eu não sabia quem tinha ficado sem resposta. | Leitura do banco da Evolution com um usuário só de leitura, listas de não lidas e sem resposta, e envio e arquivamento em duas etapas (prévia, código e confirmação). |
+
 ## Ferramentas
 
 **Leitura**
